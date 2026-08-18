@@ -1,0 +1,7 @@
+{
+  "name": "SRM",
+  "description": "SRM interactive 3D shoe product landing page with Spline 3D hero, Lenis smooth scrolling, and GSAP scroll reveals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
